@@ -115,15 +115,7 @@ Power BI Desktop | DAX | Microsoft Excel
 ---
 **Built by Vijay Amin | March 2026**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](your-linkedin-url-here)
+[linkedin] (https://www.linkedin.com/in/jay-amin-247008158 )
 [![GitHub](https://img.shields.io/badge/GitHub-jayzprogram-black)](https://github.com/jayzprogram)
-```
 
----
 
-## After Pasting
-
-1. Scroll down
-2. Write commit message:
-```
-Add README with full project documentation
